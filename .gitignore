@@ -1,0 +1,29 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Скомпилированные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.log
